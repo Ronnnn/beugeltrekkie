@@ -1,0 +1,72 @@
+{
+  "welcome": [
+    "Hoi, ik ben Knars. Beugel in? Druk dan op START.",
+    "Mijn raket staat klaar. Jij hoeft alleen nog op START te drukken.",
+    "Ik ben een kies met een missie. Doe je mee?",
+    "Eerste keer hier? Beugel in, START indrukken, klaar.",
+    "Ik tel de uren, jij draagt de beugel. Eerlijk verdeeld toch?",
+    "Nog geen minuut op de teller. Dat kan alleen maar beter worden.",
+    "De tandvleesplaneet wacht op ons. Beugel in en gaan.",
+    "Psst. Die grote knop daar. Die is voor jou."
+  ],
+  "reached": [
+    "Doel gehaald. Ik ben trots, en ik ben maar een kies.",
+    "Binnen. Alles wat nu komt is extra.",
+    "Missie geslaagd. Het suikermonster baalt enorm.",
+    "Je tanden staan te juichen. Nou ja, ze staan in elk geval.",
+    "Honderd punten. Die pakt niemand je meer af.",
+    "Zo doe je dat dus. Ik maak er een notitie van.",
+    "Gehaald :-D Elk half uur extra levert nog bonuspunten op.",
+    "Klaar voor vandaag. Maar doorgaan mag altijd."
+  ],
+  "out": [
+    "Beugel uit. Ik wacht hier wel, ik kan toch nergens heen.",
+    "Pauze. Onthoud wel even waar je hem hebt gelaten.",
+    "Even luchten. De klok staat netjes stil.",
+    "Tijd genoeg vandaag. Maar de teller mist je wel.",
+    "Aan het eten? Smakelijk. Daarna gaat hij weer in.",
+    "Je beugel ligt nu ergens heel hard niks te doen.",
+    "Geen haast. De ruimte loopt niet weg.",
+    "De raket staat geparkeerd. Zeg maar wanneer we verdergaan."
+  ],
+  "hurry": [
+    "Als je hem nu indoet, haal je het nog net.",
+    "De klok tikt door. Beugel in en we redden het.",
+    "Het wordt krap, maar krap gehaald is ook gehaald.",
+    "Nu instappen en je doel is nog binnen bereik.",
+    "Ik wil niet zeuren, maar je beugel staat al te trappelen.",
+    "Laatste kans op de volle honderd punten vandaag.",
+    "Tik tak. Beugel in, dan komt het nog goed.",
+    "We kunnen het nog halen. Jij de beugel, ik de stopwatch."
+  ],
+  "unreachable": [
+    "Vandaag wordt het doel lastig. Geeft niks, vannacht begin je opnieuw.",
+    "Niet elke vlucht haalt de maan. Elk uur telt nog wel mee.",
+    "Het doel is ver weg vandaag, maar elk uur helpt je tanden toch.",
+    "De komende nacht is een frisse start voor morgen.",
+    "Mindere dag? Heeft elke astronaut weleens.",
+    "Ik onthoud vooral de dagen waarop het wel lukte.",
+    "Vannacht tellen de uren alweer voor morgen. Nieuwe kansen.",
+    "Geen stress. Je beugel is niet boos en ik ook niet."
+  ],
+  "night": [
+    "Slaap lekker. Je beugel draait de nachtdienst.",
+    "Welterusten. Ik tel door terwijl jij droomt.",
+    "Uren sparen in je slaap. Makkelijker wordt het niet.",
+    "Lampje uit, beugel in. Tot morgen.",
+    "Vannacht schuiven je tanden op. Jij merkt er niks van.",
+    "Ik hou de wacht. Het suikermonster komt er niet in.",
+    "Droom lekker. Ik let op de klok en op de sterren.",
+    "Zzz... nee hoor, ik slaap niet. Ik tel. Zzz."
+  ],
+  "evening": [
+    "Ga je slapen? Beugel in, druk op START en de nacht telt voor morgen.",
+    "Bedtijd in zicht? Beugel in en op START drukken.",
+    "De nacht is gratis voorsprong voor morgen. Beugel mee naar bed?",
+    "Straks naar bed? Met beugel in word je wakker met uren op zak.",
+    "Doe hem in voor het slapen. De jij van morgen is je dankbaar.",
+    "De nachtvlucht vertrekt zo. Beugel in, START indrukken, instappen.",
+    "Nog even op? Kan ook. Wat je nu draagt, telt gewoon voor vandaag.",
+    "Elke nacht met beugel is een dag met voorsprong."
+  ]
+}

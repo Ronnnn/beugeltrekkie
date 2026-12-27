@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from assets/svg/brand/icon_monochrome.svg by tool/svg_to_drawable.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+  android:width="108dp" android:height="108dp"
+  android:viewportWidth="108" android:viewportHeight="108">
+  <group android:translateX="12.000" android:translateY="10.800" android:scaleX=".35" android:scaleY=".35">
+    <path android:fillColor="#000000" android:fillType="evenOdd"
+      android:pathData="M60 92C55 60 80 45 99 53C112 58 128 58 141 53C160 45 185 60 180 92C177 117 170 128 168 150C166 172 163 196 149 196C136 196 139 168 120 168C101 168 104 196 91 196C77 196 74 172 72 150C70 128 63 117 60 92ZM88 96C88 104 93 110.500 99 110.500C105 110.500 110 104 110 96C110 88 105 81.500 99 81.500C93 81.500 88 88 88 96ZM130 96C130 104 135 110.500 141 110.500C147 110.500 152 104 152 96C152 88 147 81.500 141 81.500C135 81.500 130 88 130 96ZM90 120C107 126 133 126 150 120C151 134 142 141 134 143C126 140 114 140 106 143C98 141 89 134 90 120Z"/>
+    <path android:strokeColor="#000000" android:strokeWidth="9" android:strokeLineCap="round"
+      android:pathData="M42 106C43 146 78 170 120 170C162 170 197 146 198 106"/>
+  </group>
+</vector>

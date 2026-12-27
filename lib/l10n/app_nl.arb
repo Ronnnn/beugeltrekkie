@@ -1,0 +1,706 @@
+{
+  "@@locale": "nl",
+  "appTitle": "beugeltrekkie",
+  "@appTitle": {
+    "description": "App name. FIXED VALUE: beugeltrekkie"
+  },
+  "mascotName": "Knars",
+  "@mascotName": {
+    "description": "Name of the mascot: a cheeky molar-shaped space explorer wearing the brace. Invent a good short name (max 10 chars), no existing brand/film character."
+  },
+  "navToday": "Vandaag",
+  "@navToday": {
+    "description": "Bottom tab: today's timer. max 9 chars"
+  },
+  "navScores": "Scores",
+  "@navScores": {
+    "description": "Bottom tab: scores, charts, history. max 9 chars"
+  },
+  "navPrizes": "Prijzen",
+  "@navPrizes": {
+    "description": "Bottom tab: points, ranks, badges, outfits. max 9 chars"
+  },
+  "navSettings": "Instellingen",
+  "@navSettings": {
+    "description": "Tooltip/title of the settings screen"
+  },
+  "durationHm": "{hours}u {minutes}m",
+  "@durationHm": {
+    "description": "Short duration. FIXED VALUE: {hours}u {minutes}m",
+    "placeholders": {
+      "hours": {
+        "type": "int",
+        "example": "9"
+      },
+      "minutes": {
+        "type": "String",
+        "example": "05"
+      }
+    }
+  },
+  "durationM": "{minutes} min",
+  "@durationM": {
+    "description": "Short duration under an hour. FIXED VALUE: {minutes} min",
+    "placeholders": {
+      "minutes": {
+        "type": "int",
+        "example": "42"
+      }
+    }
+  },
+  "durationSpoken": "{hours} uur en {minutes, plural, one{1 minuut} other{{minutes} minuten}}",
+  "@durationSpoken": {
+    "description": "Screen reader version of a duration in full words",
+    "placeholders": {
+      "hours": {
+        "type": "int",
+        "example": "9"
+      },
+      "minutes": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "onboardingTitle": "Welkom aan boord!",
+  "@onboardingTitle": {
+    "description": "First-run headline, mascot says hi. max 32 chars"
+  },
+  "onboardingBody": "Ik ben Knars, kies van beroep en ruimtereiziger in mijn vrije tijd. Druk op START als je beugel erin gaat en op STOP als hij eruit komt, dan tel ik de uren.",
+  "@onboardingBody": {
+    "description": "2 short sentences: mascot introduces itself (use the mascot name literally) and what the app does: press START when brace goes in, STOP when it comes out."
+  },
+  "onboardingGoalQuestion": "Hoeveel uur per dag moet je beugel in?",
+  "@onboardingGoalQuestion": {
+    "description": "Question: how many hours a day must your brace be in? max 48 chars"
+  },
+  "onboardingGoalHint": "Weet je het niet zeker? Je orthodontist weet het wel.",
+  "@onboardingGoalHint": {
+    "description": "Hint: unsure? your orthodontist knows. max 60 chars"
+  },
+  "onboardingNight": "De nacht telt mee voor de volgende dag, hoe laat je ook naar bed gaat, dus je wordt wakker met uren op zak. Druk je na 17:00 op START, dan vraagt Knars of je gaat slapen.",
+  "@onboardingNight": {
+    "description": "2 short sentences: the night counts for the next day, however early or late you go to bed, so you wake up with hours already in the pocket. If you press START after 17:00, Knars asks whether you are going to bed. max 170 chars"
+  },
+  "onboardingButton": "Aan de slag",
+  "@onboardingButton": {
+    "description": "Button that finishes onboarding. max 18 chars"
+  },
+  "homeStart": "START",
+  "@homeStart": {
+    "description": "FIXED VALUE: START"
+  },
+  "homeStop": "STOP",
+  "@homeStop": {
+    "description": "FIXED VALUE: STOP"
+  },
+  "homeStartHint": "beugel in",
+  "@homeStartHint": {
+    "description": "Tiny caption under START on the button: brace goes in. max 20 chars"
+  },
+  "homeStopHint": "beugel uit",
+  "@homeStopHint": {
+    "description": "Tiny caption under STOP on the button: brace comes out. max 20 chars"
+  },
+  "homeDayToday": "Telt voor vandaag",
+  "@homeDayToday": {
+    "description": "Label above the timer: counting for today. max 22 chars"
+  },
+  "homeDayTomorrow": "Telt al voor {weekday}",
+  "@homeDayTomorrow": {
+    "description": "Label above the timer once the night has begun: this already counts for tomorrow. max 26 chars",
+    "placeholders": {
+      "weekday": {
+        "type": "String",
+        "example": "dinsdag"
+      }
+    }
+  },
+  "homeWorn": "gedragen",
+  "@homeWorn": {
+    "description": "Label under the big worn-time number. max 18 chars, no placeholder"
+  },
+  "homeRemaining": "Nog {time} te gaan",
+  "@homeRemaining": {
+    "description": "Time still to wear today. max 14 chars + time",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "4u 48m"
+      }
+    }
+  },
+  "homeGoalReached": "Doel gehaald",
+  "@homeGoalReached": {
+    "description": "Shown instead of remaining when goal is reached. max 22 chars"
+  },
+  "homeExtra": "{time} extra",
+  "@homeExtra": {
+    "description": "Time worn beyond the goal",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "0u 35m"
+      }
+    }
+  },
+  "homeGoal": "Doel: {time}",
+  "@homeGoal": {
+    "description": "Today's goal",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "14u 00m"
+      }
+    }
+  },
+  "homeFinishAt": "Om {time} haal je je doel",
+  "@homeFinishAt": {
+    "description": "While wearing: clock time at which the goal will be reached if brace stays in. max 24 chars + time",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "16:42"
+      }
+    }
+  },
+  "homeFinishTomorrowAt": "Morgen om {time} haal je je doel",
+  "@homeFinishTomorrowAt": {
+    "description": "Same, but that moment is tomorrow",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "09:15"
+      }
+    }
+  },
+  "homeLatestStart": "Beugel in vóór {time}, dan haal je het",
+  "@homeLatestStart": {
+    "description": "Not wearing: latest clock time the brace must go back in to still make the goal before bedtime. Friendly, urgent, not scary. max 34 chars + time",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "15:20"
+      }
+    }
+  },
+  "homeUnreachable": "Je doel wordt vandaag waarschijnlijk krap. Bijna telt ook. Vannacht telt al voor morgen.",
+  "@homeUnreachable": {
+    "description": "Goal can probably not be made any more before bedtime (bedtime is an estimate, so do not sound absolute). Kind and motivating: nearly also counts, and the coming night already counts for tomorrow. max 90 chars"
+  },
+  "homeWarmup": "Oefendag vandaag, lekker inkomen. Vannacht begint je eerste echte beugeldag.",
+  "@homeWarmup": {
+    "description": "Replaces homeUnreachable on the very first day, when the app was installed too late in the day to still make the goal. Cheerful: today is a practice day (use the word Oefendag), the first real brace day starts with the coming night. max 80 chars"
+  },
+  "homeNightHint": "Blijft je beugel de hele nacht in? Dan telt dit stuk alsnog voor morgen.",
+  "@homeNightHint": {
+    "description": "Shown in small text in the evening while the brace is in and the child said it is not going to bed yet: if the brace stays in all night, this whole stretch will count for tomorrow. max 75 chars"
+  },
+  "bedtimeQuestion": "Ga je al naar bed?",
+  "@bedtimeQuestion": {
+    "description": "Question right after START was pressed after 17:00: are you going to bed (already)? The brace is already in. max 26 chars"
+  },
+  "bedtimeExplain": "Dan telt deze nacht helemaal mee voor morgen.",
+  "@bedtimeExplain": {
+    "description": "One short sentence under the question that says why it matters: then the night counts for tomorrow. max 70 chars"
+  },
+  "bedtimeYes": "Ja, naar bed",
+  "@bedtimeYes": {
+    "description": "Big button: yes, I am going to bed. max 14 chars"
+  },
+  "bedtimeNo": "Nee, nog niet",
+  "@bedtimeNo": {
+    "description": "Big button: no, not yet. max 14 chars"
+  },
+  "homeInSince": "Beugel in sinds {time}",
+  "@homeInSince": {
+    "description": "Brace has been in since clock time",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "19:02"
+      }
+    }
+  },
+  "homeOutSince": "Beugel uit sinds {time}",
+  "@homeOutSince": {
+    "description": "Brace has been out since clock time",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "07:10"
+      }
+    }
+  },
+  "homeStillIn": "Beugel nog in? Of STOP vergeten? Pas de tijd aan in het logboek bij Scores.",
+  "@homeStillIn": {
+    "description": "Shown when the brace has been in for more than 16 hours without a break: maybe STOP was forgotten. Friendly question that also says you can fix the time in the logbook on the Scores tab. max 80 chars"
+  },
+  "homeNeverWorn": "Beugel in? Druk dan op START.",
+  "@homeNeverWorn": {
+    "description": "Status before the very first START ever. max 40 chars"
+  },
+  "homeJokeHint": "Tik voor de clou",
+  "@homeJokeHint": {
+    "description": "Hint on the speech bubble: tap to reveal the punchline. max 22 chars"
+  },
+  "homeReplayParty": "Feestje opnieuw",
+  "@homeReplayParty": {
+    "description": "Button to replay the celebration after goal reached. max 20 chars"
+  },
+  "streakDays": "{count, plural, =0{Nog geen reeks} one{1 dag op rij} other{{count} dagen op rij}}",
+  "@streakDays": {
+    "description": "Streak length in days in a row (plural, count)",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "pointsAmount": "{count, plural, one{1 punt} other{{count} punten}}",
+  "@pointsAmount": {
+    "description": "Amount of points (plural, count)",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "120",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "homeRingSemantics": "{percent} procent van je doel gehaald",
+  "@homeRingSemantics": {
+    "description": "Screen reader text for the progress ring",
+    "placeholders": {
+      "percent": {
+        "type": "int",
+        "example": "64"
+      }
+    }
+  },
+  "scoresTitle": "Jouw scores",
+  "@scoresTitle": {
+    "description": "Scores screen title. max 22 chars"
+  },
+  "scoresWeek": "Laatste 7 dagen",
+  "@scoresWeek": {
+    "description": "Last 7 days score label. max 16 chars"
+  },
+  "scoresMonth": "Laatste 30 dagen",
+  "@scoresMonth": {
+    "description": "Last 30 days score label. max 16 chars"
+  },
+  "scoresNone": "Nog geen score. Na je eerste volle beugeldag staat hij hier.",
+  "@scoresNone": {
+    "description": "Shown when there is no score yet (after the first full day it appears). max 70 chars"
+  },
+  "chartWornTitle": "Uren en punten per dag",
+  "@chartWornTitle": {
+    "description": "Bar chart title: per day hours worn / points. max 26 chars"
+  },
+  "chartHours": "Uren",
+  "@chartHours": {
+    "description": "Toggle: hours"
+  },
+  "chartPoints": "Punten",
+  "@chartPoints": {
+    "description": "Toggle: points"
+  },
+  "chartWeek": "7 dagen",
+  "@chartWeek": {
+    "description": "Toggle: 7 days. max 8 chars"
+  },
+  "chartMonth": "30 dagen",
+  "@chartMonth": {
+    "description": "Toggle: 30 days. max 8 chars"
+  },
+  "chartGoalLine": "doel",
+  "@chartGoalLine": {
+    "description": "Label at the goal line in the chart. max 6 chars"
+  },
+  "chartRhythmTitle": "Wanneer zat je beugel in?",
+  "@chartRhythmTitle": {
+    "description": "Title of the timeline chart showing at which hours of the day the brace was in. max 30 chars"
+  },
+  "chartRhythmHint": "Elke balk is één dag, met de nacht ervoor erbij. Gekleurd betekent: beugel in.",
+  "@chartRhythmHint": {
+    "description": "One sentence explaining the timeline chart: every bar shows one day, starting with the night before it (from 18:00 the evening before until midnight); coloured = brace in. max 90 chars"
+  },
+  "chartCalendarTitle": "Tandenkalender",
+  "@chartCalendarTitle": {
+    "description": "Title of the 5-week calendar where every day is a tooth that shines or not. max 26 chars"
+  },
+  "legendReached": "Gehaald",
+  "@legendReached": {
+    "description": "Legend: goal reached. max 12 chars"
+  },
+  "legendNear": "Bijna",
+  "@legendNear": {
+    "description": "Legend: nearly (80% or more). max 12 chars"
+  },
+  "legendLow": "Onder 80%",
+  "@legendLow": {
+    "description": "Legend: less than 80%. max 12 chars"
+  },
+  "legendNone": "Geen uren",
+  "@legendNone": {
+    "description": "Legend: not worn. max 12 chars"
+  },
+  "factsTitle": "Jouw records",
+  "@factsTitle": {
+    "description": "Title above a few personal records. max 24 chars"
+  },
+  "factLongest": "Langst achter elkaar",
+  "@factLongest": {
+    "description": "Label: longest time in one go. max 24 chars"
+  },
+  "factTotal": "Totaal gedragen",
+  "@factTotal": {
+    "description": "Label: total time worn ever. max 24 chars"
+  },
+  "factAverage": "Gemiddeld per dag",
+  "@factAverage": {
+    "description": "Label: average per day over last 30 days. max 24 chars"
+  },
+  "factStreak": "Langste reeks",
+  "@factStreak": {
+    "description": "Label: longest streak ever. max 24 chars"
+  },
+  "historyTitle": "Logboek",
+  "@historyTitle": {
+    "description": "Title of the list with all days. max 20 chars"
+  },
+  "historyEmpty": "Dit logboek is leger dan de ruimte. Doe je beugel in en druk op START.",
+  "@historyEmpty": {
+    "description": "Empty state, no days yet: funny nudge to press START. max 90 chars"
+  },
+  "historyToday": "Vandaag",
+  "@historyToday": {
+    "description": "List label for the running day. max 12 chars"
+  },
+  "historyTomorrow": "Morgen",
+  "@historyTomorrow": {
+    "description": "List label for tomorrow, shown once the night has begun. max 12 chars"
+  },
+  "historyYesterday": "Gisteren",
+  "@historyYesterday": {
+    "description": "List label for yesterday. max 12 chars"
+  },
+  "historyMore": "Meer dagen tonen",
+  "@historyMore": {
+    "description": "Button to show more days. max 18 chars"
+  },
+  "dayWarmup": "Oefendag",
+  "@dayWarmup": {
+    "description": "Label on the very first (partial) day: a practice day that does not count in the score. max 16 chars"
+  },
+  "dayDetailWorn": "{worn} van {goal} gedragen",
+  "@dayDetailWorn": {
+    "description": "Worn versus goal in the day detail",
+    "placeholders": {
+      "worn": {
+        "type": "String",
+        "example": "12u 10m"
+      },
+      "goal": {
+        "type": "String",
+        "example": "14u 00m"
+      }
+    }
+  },
+  "dayDetailEmpty": "Geen beugeltijd op deze dag.",
+  "@dayDetailEmpty": {
+    "description": "No sessions on this day. max 60 chars"
+  },
+  "dayDetailHint": "Vergeten te drukken? Tik op een tijd om hem aan te passen.",
+  "@dayDetailHint": {
+    "description": "Explains: forgot to press? tap a time to fix it. max 70 chars"
+  },
+  "sessionNow": "nu",
+  "@sessionNow": {
+    "description": "End of a session that is still running. max 6 chars"
+  },
+  "sessionAdd": "Draagtijd toevoegen",
+  "@sessionAdd": {
+    "description": "Button: add a forgotten session. max 22 chars"
+  },
+  "sessionEditTitle": "Draagtijd aanpassen",
+  "@sessionEditTitle": {
+    "description": "Title when editing a session. max 24 chars"
+  },
+  "sessionAddTitle": "Draagtijd toevoegen",
+  "@sessionAddTitle": {
+    "description": "Title when adding a session. max 24 chars"
+  },
+  "sessionIn": "Beugel in om",
+  "@sessionIn": {
+    "description": "Field label: brace went in at. max 14 chars"
+  },
+  "sessionOut": "Beugel uit om",
+  "@sessionOut": {
+    "description": "Field label: brace came out at. max 14 chars"
+  },
+  "sessionStillIn": "Zit er nog in",
+  "@sessionStillIn": {
+    "description": "Value for the out-field when still wearing. max 18 chars"
+  },
+  "sessionNight": "Hoort bij de nacht",
+  "@sessionNight": {
+    "description": "Label of an on/off switch in the time editor: this stretch belongs to the night. max 24 chars"
+  },
+  "sessionNightHint": "Telt dan mee voor {weekday}",
+  "@sessionNightHint": {
+    "description": "Small text under that switch: it then counts for the given day",
+    "placeholders": {
+      "weekday": {
+        "type": "String",
+        "example": "woensdag"
+      }
+    }
+  },
+  "sessionSave": "Opslaan",
+  "@sessionSave": {
+    "description": "Save button. max 12 chars"
+  },
+  "sessionDelete": "Verwijderen",
+  "@sessionDelete": {
+    "description": "Delete button. max 14 chars"
+  },
+  "sessionDeleted": "Draagtijd verwijderd",
+  "@sessionDeleted": {
+    "description": "Snackbar after deleting. max 40 chars"
+  },
+  "undo": "Terugzetten",
+  "@undo": {
+    "description": "Undo action. max 12 chars"
+  },
+  "cancel": "Annuleren",
+  "@cancel": {
+    "description": "Cancel button. max 12 chars"
+  },
+  "close": "Sluiten",
+  "@close": {
+    "description": "Close button. max 12 chars"
+  },
+  "errorEndBeforeStart": "Kies een eindtijd die later is dan de begintijd.",
+  "@errorEndBeforeStart": {
+    "description": "Validation: out-time must be after in-time. Say what to do. max 70 chars"
+  },
+  "errorFuture": "Die tijd moet nog komen. Kies een tijd die al voorbij is.",
+  "@errorFuture": {
+    "description": "Validation: time is in the future. max 70 chars"
+  },
+  "errorOverlap": "Deze tijd overlapt een andere draagtijd. Pas de tijden aan.",
+  "@errorOverlap": {
+    "description": "Validation: overlaps another session. max 70 chars"
+  },
+  "prizesTitle": "Prijzenkast",
+  "@prizesTitle": {
+    "description": "Prizes screen title. max 22 chars"
+  },
+  "rankLabel": "Rang {number}",
+  "@rankLabel": {
+    "description": "Rank number label",
+    "placeholders": {
+      "number": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "rankNext": "Nog {points} punten tot {rank}",
+  "@rankNext": {
+    "description": "Points to go until the next rank (points is a formatted number)",
+    "placeholders": {
+      "points": {
+        "type": "String",
+        "example": "1.250"
+      },
+      "rank": {
+        "type": "String",
+        "example": "Beugelbaas"
+      }
+    }
+  },
+  "rankMax": "Hoogste rang bereikt. Hoger kan alleen per raket.",
+  "@rankMax": {
+    "description": "Highest rank reached. max 50 chars"
+  },
+  "streakTitle": "Jouw reeks",
+  "@streakTitle": {
+    "description": "Streak card title. max 22 chars"
+  },
+  "streakNone": "Nog geen reeks. Haal vandaag je doel en dag 1 staat op de teller.",
+  "@streakNone": {
+    "description": "No streak currently: how to start one. max 70 chars"
+  },
+  "streakBest": "Beste reeks: {count, plural, one{1 dag} other{{count} dagen}}",
+  "@streakBest": {
+    "description": "Best streak ever (plural, count days)",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "outfitsTitle": "Kleedkamer van Knars",
+  "@outfitsTitle": {
+    "description": "Title of the dressing room where the mascot's outfit is chosen. max 24 chars"
+  },
+  "outfitLocked": "Vanaf rang {rank}",
+  "@outfitLocked": {
+    "description": "Outfit is unlocked at a rank",
+    "placeholders": {
+      "rank": {
+        "type": "String",
+        "example": "Beugelbaas"
+      }
+    }
+  },
+  "badgesTitle": "Badges",
+  "@badgesTitle": {
+    "description": "Badges section title. max 22 chars"
+  },
+  "badgesCount": "{earned} van {total} verdiend",
+  "@badgesCount": {
+    "description": "How many badges earned",
+    "placeholders": {
+      "earned": {
+        "type": "int",
+        "example": "4"
+      },
+      "total": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "howTitle": "Zo verdien je punten",
+  "@howTitle": {
+    "description": "Title of the points explanation. max 26 chars"
+  },
+  "howReached": "Doel gehaald",
+  "@howReached": {
+    "description": "Row: goal reached (points shown separately). max 34 chars"
+  },
+  "howNear": "Bijna gehaald (80% of meer)",
+  "@howNear": {
+    "description": "Row: nearly reached, 80% or more. max 34 chars"
+  },
+  "howExtra": "Elk extra half uur (max. 5 keer)",
+  "@howExtra": {
+    "description": "Row: every extra half hour (max 5 times). max 34 chars"
+  },
+  "howStreak": "Extra reeksdag (max. 5 keer)",
+  "@howStreak": {
+    "description": "Row: every streak day after the first, up to 5. max 38 chars"
+  },
+  "celebrationPoints": "+{points} punten",
+  "@celebrationPoints": {
+    "description": "Points earned today, big",
+    "placeholders": {
+      "points": {
+        "type": "int",
+        "example": "140"
+      }
+    }
+  },
+  "celebrationStreak": "{count, plural, one{Dag 1 van je reeks. Het begin is er!} other{{count} dagen op rij. Niet te stoppen!}}",
+  "@celebrationStreak": {
+    "description": "Streak line (plural, count) with a cheer",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "celebrationNewRank": "Nieuwe rang: {rank}",
+  "@celebrationNewRank": {
+    "description": "New rank unlocked",
+    "placeholders": {
+      "rank": {
+        "type": "String",
+        "example": "Beugelbaas"
+      }
+    }
+  },
+  "celebrationNewBadge": "{count, plural, one{Nieuwe badge verdiend} other{{count} nieuwe badges verdiend}}",
+  "@celebrationNewBadge": {
+    "description": "New badge(s) earned (plural, count)",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "celebrationButton": "Verder",
+  "@celebrationButton": {
+    "description": "Button to close the party. max 16 chars"
+  },
+  "settingsGoalTitle": "Uren per dag",
+  "@settingsGoalTitle": {
+    "description": "Setting: hours per day. max 30 chars"
+  },
+  "settingsGoalHint": "Een nieuw doel geldt vanaf vandaag. Eerdere dagen houden hun oude doel.",
+  "@settingsGoalHint": {
+    "description": "A new goal counts from today on; earlier days keep their old goal. max 90 chars"
+  },
+  "settingsLess": "15 minuten minder",
+  "@settingsLess": {
+    "description": "Accessibility label: 15 minutes less"
+  },
+  "settingsMore": "15 minuten meer",
+  "@settingsMore": {
+    "description": "Accessibility label: 15 minutes more"
+  },
+  "settingsNightTitle": "Zo tellen de nachten",
+  "@settingsNightTitle": {
+    "description": "Title of the info card about how nights are counted. max 34 chars"
+  },
+  "settingsNightBody": "De nacht telt voor de volgende dag. Om 20:00 naar bed en om 07:00 beugel uit? Dan heb je al 11 uur binnen. Na 17:00 vraagt de app bij START of je naar bed gaat. Nee? Dan telt het voor vandaag. Blijft je beugel toch in tot na middernacht, dan telt het alsnog als nacht.",
+  "@settingsNightBody": {
+    "description": "Explains the rule with an example: to bed at 20:00 and brace out at 07:00 = 11 hours for the new day. After 17:00 the app asks at START whether you are going to bed. No? Then it counts for today. But if the brace then stays in past midnight, the app counts it as the night after all. max 280 chars"
+  },
+  "settingsWipe": "Alles wissen",
+  "@settingsWipe": {
+    "description": "Button: erase everything. max 22 chars"
+  },
+  "settingsWipeTitle": "Echt alles wissen?",
+  "@settingsWipeTitle": {
+    "description": "Confirm dialog title. max 34 chars"
+  },
+  "settingsWipeBody": "Al je tijden, punten en badges zijn dan voorgoed weg. Twijfel je? Vraag het eerst aan een ouder of verzorger.",
+  "@settingsWipeBody": {
+    "description": "Confirm dialog body: all times, points and badges are gone for good; ask a parent if unsure. max 130 chars"
+  },
+  "settingsWipeConfirm": "Alles wissen",
+  "@settingsWipeConfirm": {
+    "description": "Confirm button of the dialog, names the action. max 18 chars"
+  },
+  "settingsPrivacy": "Alles blijft op deze telefoon. Geen account, geen internet.",
+  "@settingsPrivacy": {
+    "description": "Reassurance: everything stays on this phone, no account, no internet. max 90 chars"
+  },
+  "settingsLicenses": "Opensourcelicenties",
+  "@settingsLicenses": {
+    "description": "Row opening the open-source licences. max 30 chars"
+  },
+  "settingsVersion": "Versie {version}",
+  "@settingsVersion": {
+    "description": "Version label",
+    "placeholders": {
+      "version": {
+        "type": "String",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "loadError": "Er ging iets mis bij het openen van je gegevens. Sluit de app en open hem opnieuw.",
+  "@loadError": {
+    "description": "Something went wrong opening the data; try closing and reopening the app. max 100 chars"
+  }
+}

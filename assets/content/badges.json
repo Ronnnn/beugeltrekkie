@@ -1,0 +1,62 @@
+{
+  "firstStart": {
+    "title": "Lancering",
+    "earned": "Je eerste START. Zo begint elke grote reis.",
+    "hint": "Druk voor het eerst op START."
+  },
+  "firstGoal": {
+    "title": "Eerste landing",
+    "earned": "Je hebt je doel voor het eerst gehaald. Dat smaakt naar meer.",
+    "hint": "Haal voor het eerst je dagdoel."
+  },
+  "streak3": {
+    "title": "Drie op een rij",
+    "earned": "Drie dagen achter elkaar raak. Dat is geen toeval meer.",
+    "hint": "Haal je doel 3 dagen op rij."
+  },
+  "streak7": {
+    "title": "Volle week",
+    "earned": "Zeven dagen op rij. Een hele week zonder gaatje.",
+    "hint": "Haal je doel 7 dagen op rij."
+  },
+  "streak14": {
+    "title": "Dubbele week",
+    "earned": "Veertien dagen op rij. Je beugel kent je inmiddels bij naam.",
+    "hint": "Haal je doel 14 dagen op rij."
+  },
+  "streak30": {
+    "title": "Maanreis",
+    "earned": "Dertig dagen op rij. De maan is in die tijd de aarde rond geweest.",
+    "hint": "Haal je doel 30 dagen op rij."
+  },
+  "nightShift": {
+    "title": "Nachtdienst",
+    "earned": "Van 22:00 tot 07:00 zonder pauze. Slapend verdiend.",
+    "hint": "Hou je beugel in van 22:00 tot 07:00, zonder pauze."
+  },
+  "hours100": {
+    "title": "100 uur gevlogen",
+    "earned": "Honderd uur beugel. Dat zijn ruim vier hele dagen.",
+    "hint": "Draag je beugel in totaal 100 uur."
+  },
+  "hours500": {
+    "title": "500 uur gevlogen",
+    "earned": "Vijfhonderd uur. Dat is bijna drie weken aan één stuk.",
+    "hint": "Draag je beugel in totaal 500 uur."
+  },
+  "comeback": {
+    "title": "Comeback",
+    "earned": "Dag gemist en meteen weer raak. Zo doe je dat.",
+    "hint": "Haal je doel op de dag na een gemiste dag."
+  },
+  "overachiever": {
+    "title": "Overvlieger",
+    "earned": "Twee uur boven je doel. Je beugel wilde er niet meer uit.",
+    "hint": "Draag op één dag 2 uur of meer boven je doel."
+  },
+  "weekend": {
+    "title": "Weekendheld",
+    "earned": "Zaterdag én zondag gehaald. Uitslapen telt gewoon mee.",
+    "hint": "Haal je doel op zaterdag én zondag van één weekend."
+  }
+}

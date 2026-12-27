@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs><clipPath id="m"><path d="M90 114C107 120 133 120 150 114C152 139 139 154 120 154C101 154 88 139 90 114Z"/></clipPath></defs>
+  <path d="M90 114C107 120 133 120 150 114C152 139 139 154 120 154C101 154 88 139 90 114Z" fill="#7B1D45"/>
+  <g clip-path="url(#m)">
+    <ellipse cx="120" cy="154" rx="19" ry="11" fill="#FF7FA6"/>
+    <path d="M84 110H156V128C140 133 100 133 84 128Z" fill="#FFFFFF"/>
+    <path d="M106 110V132M120 110V133M134 110V132" stroke="#C6D2EC" stroke-width="2.5"/>
+  </g>
+  <path d="M90 114C107 120 133 120 150 114C152 139 139 154 120 154C101 154 88 139 90 114Z" fill="none" stroke="#101B3F" stroke-width="6" stroke-linejoin="round"/>
+</svg>

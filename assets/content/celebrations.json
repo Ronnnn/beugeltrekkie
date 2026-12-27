@@ -1,0 +1,98 @@
+{
+  "confetti": {
+    "titles": [
+      "Raak!",
+      "Confettikanon los",
+      "Volle lading"
+    ],
+    "lines": [
+      "Het regent tanden, beugels en sterren. Vandaag is dat normaal.",
+      "Het kanon was al geladen. Het wachtte alleen nog op jou.",
+      "Doel gehaald. Opruimen hoeft niet, dit is digitale confetti."
+    ]
+  },
+  "rocket": {
+    "titles": [
+      "Lancering geslaagd",
+      "Met de poetsraket",
+      "Recht de ruimte in"
+    ],
+    "lines": [
+      "Knars vliegt op een tandenborstel. Jij hebt de brandstof geleverd.",
+      "Doel gehaald. Volgende halte: de tandvleesplaneet.",
+      "Zo hard ging een tandenborstel nog nooit."
+    ]
+  },
+  "disco": {
+    "titles": [
+      "Discokies",
+      "Dansvloer vrij",
+      "Swingen maar"
+    ],
+    "lines": [
+      "Knars danst. Het ziet er niet uit, maar hij meent het.",
+      "Doel gehaald, lichten aan, wortels van de vloer.",
+      "De discobal draait speciaal voor jouw uren."
+    ]
+  },
+  "fireworks": {
+    "titles": [
+      "Knallen maar",
+      "Vuurwerk voor jou",
+      "Oooh. Aaah."
+    ],
+    "lines": [
+      "Elke knal is voor een uur waarin jij je beugel droeg.",
+      "Vuurwerk van tanden en smileys. Mag gewoon, zonder aansteker.",
+      "Doel gehaald. De hemel lacht terug :-D"
+    ]
+  },
+  "emojiRain": {
+    "titles": [
+      "Het regent smileys",
+      "Emojibui",
+      "Geen paraplu nodig"
+    ],
+    "lines": [
+      "Weerbericht: honderd procent kans op smileys.",
+      "Ze stuiteren van blijdschap. Jij mag ook.",
+      "Doel gehaald. Zelfs de emoji weten het al 😁"
+    ]
+  },
+  "ufo": {
+    "titles": [
+      "Doei suikermonster",
+      "Ontvoerd",
+      "Opgeruimd staat netjes"
+    ],
+    "lines": [
+      "De ufo neemt het suikermonster mee. Een retourtje zit er niet in.",
+      "Jouw uren hebben de ufo geroepen. Het suikermonster is weg.",
+      "Daar gaat hij. Niemand gaat hem missen."
+    ]
+  },
+  "toothpaste": {
+    "titles": [
+      "Regenboog uit de tube",
+      "Vers geperst",
+      "Een frisse knaller"
+    ],
+    "lines": [
+      "Wie zei dat er maar drie kleuren in een tube zitten?",
+      "Doel gehaald. Deze regenboog smaakt naar pepermunt.",
+      "Zo veel kleur past er dus in één tube."
+    ]
+  },
+  "fairy": {
+    "titles": [
+      "Bezoek van de fee",
+      "De tandenfee is er",
+      "Het regent munten"
+    ],
+    "lines": [
+      "De tandenfee betaalt vandaag voor uren in plaats van tanden.",
+      "Munten en sterren, en je mag je tanden gewoon houden.",
+      "Ze is speciaal voor jou omgevlogen."
+    ]
+  }
+}

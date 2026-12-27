@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same as AppColors.space in lib/app/theme.dart -->
+    <color name="space">#101B3F</color>
+</resources>

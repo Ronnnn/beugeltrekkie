@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs><clipPath id="m"><path d="M90 114C107 120 133 120 150 114C152 139 139 154 120 154C101 154 88 139 90 114Z"/></clipPath></defs>
+  <path d="M90 114C107 120 133 120 150 114C152 139 139 154 120 154C101 154 88 139 90 114Z" fill="#7B1D45"/>
+  <g clip-path="url(#m)">
+    <path d="M84 108H156V127C140 132 100 132 84 127Z" fill="#FFFFFF"/>
+    <path d="M106 108V130M120 108V131M134 108V130" stroke="#C6D2EC" stroke-width="2.5"/>
+    <path d="M84 123C100 129 140 129 156 123" fill="none" stroke="#6F7FB0" stroke-width="3.6"/>
+    <path d="M84 129C100 134 140 134 156 129V158H84Z" fill="#35E0B8"/>
+    <path d="M84 146C100 150 140 150 156 146V160H84Z" fill="#17B08F"/>
+    <circle cx="103" cy="138" r="2" fill="#E8FFF8"/><circle cx="112" cy="142" r="1.6" fill="#E8FFF8"/><circle cx="129" cy="138" r="2.2" fill="#E8FFF8"/><circle cx="137" cy="141" r="1.600" fill="#E8FFF8"/>
+  </g>
+  <path d="M90 114C107 120 133 120 150 114C152 139 139 154 120 154C101 154 88 139 90 114Z" fill="none" stroke="#101B3F" stroke-width="6" stroke-linejoin="round"/>
+</svg>
